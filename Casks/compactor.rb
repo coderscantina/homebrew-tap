@@ -1,6 +1,6 @@
 cask "compactor" do
-  version "26.11.29"
-  sha256 "5aee4182852bbfdb774b37d5c3cef70846b3c74d633b8e6ac9b2a82011f28bff"
+  version "26.12.11"
+  sha256 "a29008b01d076920e49c04ceda4afc86ae2774d391447667263684fc2fefb2eb"
 
   url "https://github.com/coderscantina/compactor/releases/download/v#{version}/Compactor-#{version}.dmg"
   name "Compactor"
